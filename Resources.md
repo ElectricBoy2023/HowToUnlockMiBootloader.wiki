@@ -1,0 +1,1 @@
+Look at the sidebar to download required resources. After that, continue.
