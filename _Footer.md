@@ -1,0 +1,1 @@
+**This guide is not approved, affiliated or made by Xiaomi.**
